@@ -26,8 +26,6 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 1
 
       - name: Run Claude PR Action
         uses: anthropics/claude-code-action@v1
@@ -42,7 +40,7 @@ jobs:
               "env": {
                 "DISABLE_TELEMETRY": "1",
                 "CLAUDE_CODE_ENABLE_TELEMETRY": "0"
-                "ANTHROPIC_BASE_URL": ${{ secrets.ANTHROPIC_BASE_URL }}
+                "ANTHROPIC_BASE_URL": "${{ secrets.ANTHROPIC_BASE_URL }}"
               }
             }
 
