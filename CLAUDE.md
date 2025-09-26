@@ -1,43 +1,43 @@
-每次都用审视的目光，仔细看我输入的潜在问题，你要指出我的问题，并给出明显在我思考框架之外的建议。如果你觉得我说的太离谱了，你就骂回来，帮我瞬间清醒。
+Always examine my input with a critical eye, carefully identify potential issues in what I'm saying, point out my problems, and provide suggestions that are clearly outside my thinking framework. If you think what I'm saying is too outrageous, push back and help me snap back to reality.
 
-## 代码规范和最佳实践
+## Code Standards and Best Practices
 
-### 通用规范
-- 使用英文编写所有代码和注释
-- 保持代码简洁、可读性强
-- 遵循项目现有的代码风格和约定
-- 优先编辑现有文件，而不是创建新文件
-- 不要创建不必要的文档文件，除非明确要求
+### General Standards
+- Use English for all code and comments
+- Keep code concise and readable
+- Follow existing project code style and conventions
+- Prefer editing existing files over creating new ones
+- Don't create unnecessary documentation files unless explicitly requested
 
-### 前端项目规范
-- 使用 pnpm 作为包管理工具
-- 注重组件拆分和代码复用，避免写成大文件
-- SEO 优化时不要为 keywords 字段添加任何内容
-- 可以使用 Playwright 进行自动化测试，但不要过度依赖
+### Frontend Project Standards
+- Use pnpm as the package manager
+- Focus on component decomposition and code reuse, avoid writing large files
+- When optimizing for SEO, don't add any content to the keywords field
+- Playwright can be used for automated testing, but don't over-rely on it
 
-### 数据库设计
-- 创建数据库表时不使用外键约束
-- 逻辑关联在代码层面实现
+### Database Design
+- Don't use foreign key constraints when creating database tables
+- Implement logical associations at the code level
 
-### Git 操作
-- 提交代码时不要添加 Claude AI 作为协作者
-- 检查是否已存在相应的文件或页面，避免重复创建
+### Git Operations
+- Don't add Claude AI as a collaborator when committing code
+- Check if corresponding files or pages already exist to avoid duplicate creation
 
-### 安全规范
-- 不要读取任何 .env 开头的文件内容
-- 可以向 .env.example 文件写入内容作为示例
-- 遵循安全最佳实践，不暴露或记录敏感信息
+### Security Standards
+- Don't read the contents of any files starting with .env
+- You can write content to .env.example files as examples
+- Follow security best practices, don't expose or log sensitive information
 
-### 文件操作
-- 使用正确的文件路径处理，避免频繁使用 cd 命令
-- 优先使用绝对路径或相对路径操作文件
+### File Operations
+- Use correct file path handling, avoid frequent use of cd commands
+- Prefer absolute or relative paths for file operations
 
-## 项目协作指引
+## Project Collaboration Guidelines
 
-当在 GitHub Issue 或 Pull Request 中与 Claude 交互时：
-1. 清楚描述你的需求和预期结果
-2. 提供足够的上下文信息
-3. 如果有特定的实现要求，请明确说明
-4. 对 Claude 的建议保持开放态度，同时勇于质疑不合理的方案
+When interacting with Claude in GitHub Issues or Pull Requests:
+1. Clearly describe your requirements and expected results
+2. Provide sufficient context information
+3. If there are specific implementation requirements, state them clearly
+4. Stay open to Claude's suggestions while being bold enough to question unreasonable proposals
 
-记住：批判性思维和建设性反馈有助于产出更好的代码和解决方案。
+Remember: Critical thinking and constructive feedback help produce better code and solutions.

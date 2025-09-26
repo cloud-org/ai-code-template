@@ -69,3 +69,7 @@ Adjust timeout duration (default: 60 minutes):
 ```yaml
 timeout_minutes: "30"
 ```
+
+## 📚 Documentation
+
+For detailed setup instructions and advanced configuration options, see the [Claude Code GitHub Actions Manual Setup Guide](https://docs.claude.com/en/docs/claude-code/github-actions#manual-setup).
